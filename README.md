@@ -23,12 +23,13 @@
 
 | ファイル | 内容 |
 |---|---|
-| `lostfound.zip` | アプリケーション一式（設置方法は zip 内の `README.txt`） |
+| `lostfound/` | アプリケーションのソースコード（設置方法は `lostfound/README.txt`） |
+| `lostfound.zip` | 上のフォルダをまとめたもの（ダウンロード用） |
 | `final_document.pdf` | アプリケーションの説明（スクリーンショット）、動作確認結果、既知の不具合 |
 
 ## 動かし方
 
-1. `lostfound.zip` を展開し、`lostfound` フォルダを Web サーバの公開フォルダに置きます
+1. `lostfound` フォルダ（または `lostfound.zip` を展開したもの）を Web サーバの公開フォルダに置きます
 2. `config.php` のデータベース接続情報を環境に合わせます
 3. ブラウザで `setup.php` を開き、テーブルとサンプルデータを作ります
 4. `index.php` を開いてログインします（サンプルのアカウントは `README.txt` を参照）
